@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ansari's Collection - Premium Auto Parts</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap"
+    rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Ansari's Collection</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="#"><i class="fas fa-shopping-cart"></i></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Slider -->
+  <section class="hero">
+    <div class="swiper hero-slider">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide hero-slide"
+          style="background-image: url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?ixlib=rb-4.0.3&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&amp;auto=format&amp;fit=crop&amp;w=2070&amp;q=80');">
+          <div>
+            <h1>Premium Auto Parts Collection</h1>
+            <p>Discover top-quality parts for your vehicle</p>
+            <a href="#products" class="btn btn-primary btn-lg">Shop Now</a>
+          </div>
+        </div>
+        <div class="swiper-slide hero-slide"
+          style="background-image: url(assets/img1.jpg);">
+          <div>
+            <!-- <img class="swiper-slide hero-slide" src="assets/img1.jpg" alt=""> -->
+            <h1>Fast Delivery Guaranteed</h1>
+            <p>Get your parts delivered quickly to your door</p>
+            <a href="#products" class="btn btn-primary btn-lg">Browse Catalog</a>
+          </div>
+        </div>
+        <div class="swiper-slide hero-slide"
+          style="background-image: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-4.0.3&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&amp;auto=format&amp;fit=crop&amp;w=2070&amp;q=80');">
+          <div>
+            <h1>Best Prices Everyday</h1>
+            <p>Competitive pricing on all auto parts</p>
+            <a href="#products" class="btn btn-primary btn-lg">View Deals</a>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section id="products" class="product-grid container fade-in-up">
+    <div class="row mb-5">
+      <div class="col text-center">
+        <h2 class="mb-4">Featured Products</h2>
+        <p class="lead">Best selling auto parts from Ansari's Collection</p>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6">
+        <div class="card product-card h-100">
+          <div class="product-img"
+            style="background-image: url('https://images.unsplash.com/photo-1526170375885-4d8bd48a4ebf?w=400');"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="product-title card-title">Performance Brake Pads</h5>
+            <p class="card-text">High quality ceramic brake pads</p>
+            <div class="mt-auto">
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">$89.99</span>
+                <button class="btn btn-primary add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="card product-card h-100">
+          <div class="product-img"
+            style="background-image: url('https://images.unsplash.com/photo-1502877338535-766e3a6052c0?w=400');"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="product-title card-title">Oil Filter Set</h5>
+            <p class="card-text">Complete oil filter replacement kit</p>
+            <div class="mt-auto">
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">$24.99</span>
+                <button class="btn btn-primary add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="card product-card h-100">
+          <div class="product-img"
+            style="background-image: url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=400');"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="product-title card-title">Air Intake Kit</h5>
+            <p class="card-text">High flow air intake system</p>
+            <div class="mt-auto">
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">$199.99</span>
+                <button class="btn btn-primary add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="card product-card h-100">
+          <div class="product-img"
+            style="background-image: url('https://images.unsplash.com/photo-1505138741186-2097f1e22d8e?w=400');"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="product-title card-title">Spark Plugs</h5>
+            <p class="card-text">Performance iridium spark plugs</p>
+            <div class="mt-auto">
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">$49.99</span>
+                <button class="btn btn-primary add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="card product-card h-100">
+          <div class="product-img"
+            style="background-image: url('https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400');"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="product-title card-title">Battery</h5>
+            <p class="card-text">Heavy duty car battery</p>
+            <div class="mt-auto">
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">$129.99</span>
+                <button class="btn btn-primary add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="card product-card h-100">
+          <div class="product-img"
+            style="background-image: url('https://images.unsplash.com/photo-1542158822-a86be2700d89?w=400');"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="product-title card-title">Tires Set</h5>
+            <p class="card-text">All-season performance tires</p>
+            <div class="mt-auto">
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">$599.99</span>
+                <button class="btn btn-primary add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="categories fade-in-up">
+    <div class="container">
+      <div class="row mb-5">
+        <div class="col text-center">
+          <h2>Shop by Category</h2>
+          <p class="lead">Find parts for every part of your vehicle</p>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-2 col-6">
+          <div class="category-item">
+            <div class="category-icon">
+              <i class="fas fa-car-battery"></i>
+            </div>
+            <h5>Batteries</h5>
+          </div>
+        </div>
+        <div class="col-md-2 col-6">
+          <div class="category-item">
+            <div class="category-icon">
+              <i class="fas fa-tools"></i>
+            </div>
+            <h5>Brakes</h5>
+          </div>
+        </div>
+        <div class="col-md-2 col-6">
+          <div class="category-item">
+            <div class="category-icon">
+              <i class="fas fa-tint"></i>
+            </div>
+            <h5>Filters</h5>
+          </div>
+        </div>
+        <div class="col-md-2 col-6">
+          <div class="category-item">
+            <div class="category-icon">
+              <i class="fas fa-car"></i>
+            </div>
+            <h5>Engine</h5>
+          </div>
+        </div>
+        <div class="col-md-2 col-6">
+          <div class="category-item">
+            <div class="category-icon">
+              <i class="fas fa-cog"></i>
+            </div>
+            <h5>Suspension</h5>
+          </div>
+        </div>
+        <div class="col-md-2 col-6">
+          <div class="category-item">
+            <div class="category-icon">
+              <i class="fas fa-car-side"></i>
+            </div>
+            <h5>Tires</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats text-center fade-in-up">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="stat-number" data-count="50000">0</div>
+          <h5>Happy Customers</h5>
+        </div>
+        <div class="col-md-3">
+          <div class="stat-number" data-count="1000000">0</div>
+          <h5>Parts in Stock</h5>
+        </div>
+        <div class="col-md-3">
+          <div class="stat-number" data-count="29">0</div>
+          <h5>Years Experience</h5>
+        </div>
+        <div class="col-md-3">
+          <div class="stat-number" data-count="500">0</div>
+          <h5>Partner Brands</h5>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-5 bg-light">
+
+    <div class="container fade-in-up">
+      <div class="row mb-5">
+        <div class="col text-center">
+          <h2>What Our Customers Say</h2>
+        </div>
+      </div>
+      <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner testimonial-carousel">
+          <div class="carousel-item active">
+            <blockquote class="testimonial-text">"Best auto parts store! Fast shipping and great quality."</blockquote>
+            <p><strong>- John D.</strong></p>
+          </div>
+          <div class="carousel-item">
+            <blockquote class="testimonial-text">"Found exactly what I needed for my car repair. Highly recommend!"
+            </blockquote>
+            <p><strong>- Sarah K.</strong></p>
+          </div>
+          <div class="carousel-item">
+            <blockquote class="testimonial-text">"Excellent customer service and competitive prices."</blockquote>
+            <p><strong>- Mike R.</strong></p>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Previews -->
+  <section class="blog fade-in-up">
+    <div class="container">
+      <div class="row mb-5">
+        <div class="col text-center">
+          <h2>Latest Blog Posts</h2>
+          <p class="lead">Automotive tips and industry news</p>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card blog-card h-100">
+            <div class="card-img-top"
+              style="height: 200px; background-image: url('https://images.unsplash.com/photo-1558618048-7f896e85a8e8?w=400'); background-size: cover;">
+            </div>
+            <div class="card-body">
+              <small class="text-muted">Dec 15, 2024</small>
+              <h5 class="card-title mt-2">How to Choose the Right Brake Pads</h5>
+              <p class="card-text">Learn how to select brake pads for optimal performance...</p>
+              <a href="products.html" class="btn btn-primary">Read More</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card blog-card h-100">
+            <div class="card-img-top"
+              style="height: 200px; background-image: url('https://images.unsplash.com/photo-1583121274602-d2604acde467?w=400'); background-size: cover;">
+            </div>
+            <div class="card-body">
+              <small class="text-muted">Dec 10, 2024</small>
+              <h5 class="card-title mt-2">Winter Tire Maintenance Guide</h5>
+              <p class="card-text">Essential tips for keeping your tires safe this winter...</p>
+              <a href="products.html" class="btn btn-primary">Read More</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card blog-card h-100">
+            <div class="card-img-top"
+              style="height: 200px; background-image: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=400'); background-size: cover;">
+            </div>
+            <div class="card-body">
+              <small class="text-muted">Dec 5, 2024</small>
+              <h5 class="card-title mt-2">Top 5 Oil Filter Brands</h5>
+              <p class="card-text">Compare the best oil filters for your engine...</p>
+              <a href="products.html" class="btn btn-primary">Read More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="py-5 bg-dark text-white">
+
+    <div class="container text-center fade-in-up">
+      <h2>Subscribe to Newsletter</h2>
+      <p class="lead mb-4">Get latest deals and new products</p>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <div class="input-group">
+            <input type="email" class="form-control" placeholder="Enter your email">
+            <button class="btn btn-primary">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brands Section -->
+  <section class="brands fade-in-up">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col text-center mb-4">
+          <h2>Trusted Brands</h2>
+          <p class="lead">We carry parts from the world's leading manufacturers</p>
+        </div>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-auto">
+          <img style="border-radius: 28px;" src="assets/bosch.png" alt="Bosch"
+            class="brand-logo img-fluid">
+        </div>
+        <div class="col-auto">
+          <img style="border-radius: 28px;" src="assets/denso.png"
+            alt="Denso" class="brand-logo img-fluid">
+        </div>
+        <div class="col-auto">
+          <img style="border-radius: 28px;" src="assets/flow.png" alt="Magnaflow"
+            class="brand-logo img-fluid">
+        </div>
+        <div class="col-auto">
+          <img style="border-radius: 28px;" src="assets/ngk.png" alt="NGK"
+            class="brand-logo img-fluid">
+        </div>
+        <div class="col-auto">
+          <img style="border-radius: 28px;" src="assets/michelin.png"
+            alt="Michelin" class="brand-logo img-fluid">
+        </div>
+        <div class="col-auto">
+          <img style="border-radius: 28px;" src="assets/acd.png" alt="ACDelco"
+            class="brand-logo img-fluid">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-4">
+          <h5>Ansari's Collection</h5>
+          <p>Your trusted source for premium auto parts and accessories.</p>
+        </div>
+        <div class="col-lg-2 col-md-6 mb-4">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="products.html" class="footer-link">Products</a></li>
+            <li><a href="about.html" class="footer-link">About</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6 mb-4">
+          <h6>Support</h6>
+          <ul class="list-unstyled">
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+            <li><a href="#" class="footer-link">FAQ</a></li>
+            <li><a href="#" class="footer-link">Shipping</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 mb-4">
+          <h6>Contact Info</h6>
+          <h6>Contact Info</h6>
+          <p><i class="fas fa-phone"></i> +92 3102044321</p>
+            <p><i class="fas fa-envelope"></i> info@ansaricollection.com</p>
+        </div>
+      </div>
+      <hr>
+      <div class="row">
+        <div class="col text-center">
+          <p class="mb-0">&copy; 2026 Ansari's Collection. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+  <script>
+    // Initialize Swiper
+    new Swiper('.hero-slider', {
+      loop: true,
+      autoplay: {
+        delay: 5000,
+      },
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+    });
+  </script>
+</body>
+
+</html>

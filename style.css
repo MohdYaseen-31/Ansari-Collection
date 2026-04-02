@@ -1,0 +1,231 @@
+/* Ansari's Collection - Custom Styles */
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset and base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Header */
+.navbar {
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  padding: 1rem 0;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #dc3545 !important; /* Red accent like auto themes */
+}
+
+.nav-link {
+  font-weight: 500;
+  color: #333 !important;
+  margin: 0 1rem;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #dc3545 !important;
+}
+
+/* Hero Slider */
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-slide {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.btn-primary {
+  background: #dc3545;
+  border-color: #dc3545;
+  padding: 12px 30px;
+  font-weight: 500;
+  border-radius: 50px;
+}
+
+/* Products Section */
+.product-grid {
+  padding: 80px 0;
+}
+
+.product-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.product-img {
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+}
+
+.product-title {
+  font-weight: 600;
+  margin: 15px 0 5px;
+}
+
+.product-price {
+  color: #dc3545;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+/* Testimonials */
+.testimonial-carousel .carousel-item {
+  padding: 50px 20%;
+  text-align: center;
+}
+
+.testimonial-text {
+  font-style: italic;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+/* Categories */
+.categories {
+  padding: 80px 0;
+  background: #f8f9fa;
+}
+
+.category-item {
+  text-align: center;
+  padding: 30px 15px;
+  transition: transform 0.3s;
+}
+
+.category-item:hover {
+  transform: translateY(-10px);
+}
+
+.category-icon {
+  font-size: 3rem;
+  color: #dc3545;
+  margin-bottom: 20px;
+}
+
+/* Stats */
+.stats {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #dc3545, #c82333);
+  color: white;
+}
+
+.stat-number {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+/* Blog */
+.blog {
+  padding: 80px 0;
+}
+
+.blog-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Brands */
+.brands {
+  padding: 50px 0;
+  background: #f8f9fa;
+}
+
+.brand-logo {
+  height: 60px;
+  max-width: 150px;
+  opacity: 0.7;
+  transition: opacity 0.3s;
+}
+
+.brand-logo:hover {
+  opacity: 1;
+}
+
+
+/* Footer */
+footer {
+  background: #222;
+  color: white;
+  padding: 50px 0 20px;
+}
+
+.footer-link {
+  color: #ccc;
+  transition: color 0.3s;
+}
+
+.footer-link:hover {
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+  
+  .nav-link {
+    margin: 0 0.5rem;
+  }
+  
+  /* Fix sidebar filter on mobile */
+  .col-lg-3.vh-100 {
+    position: relative !important;
+  }
+}
+
+
+/* Custom animations */
+@keyframes fadeInUp {\n  from {\n    opacity: 0;\n    transform: translateY(20px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}
+
+.fade-in-up {
+  animation: fadeInUp 1s ease-out;
+}
+/* .brand00{
+  border-radius: 5px;
+} */
